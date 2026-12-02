@@ -1,2 +1,3 @@
-# Student-Management-System
-A simple system for organizing and managing student records.
+# Student Management System
+
+This system helps keep student records organized and easy to manage.
